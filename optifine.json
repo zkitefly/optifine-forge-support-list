@@ -1,5 +1,13 @@
 [
     {
+        "name": "26.3-OptiFine_HD_U_K3_pre4",
+        "time": "2026/12/08",
+        "ispreview": true,
+        "mcversion": "26.3",
+        "filename": "preview_OptiFine_26.3_HD_U_K3_pre4.jar",
+        "forge": "Neo118"
+    },
+    {
         "name": "26.3-OptiFine_HD_U_K3_pre3",
         "time": "2026/12/06",
         "ispreview": true,
