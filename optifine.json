@@ -1,59 +1,11 @@
 [
     {
-        "name": "26.3-OptiFine_HD_U_K3_pre7",
-        "time": "2026/12/09",
-        "ispreview": true,
+        "name": "26.3-OptiFine_HD_U_K3",
+        "time": "2026/12/10",
+        "ispreview": false,
         "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre7.jar",
+        "filename": "OptiFine_26.3_HD_U_K3.jar",
         "forge": "Neo119"
-    },
-    {
-        "name": "26.3-OptiFine_HD_U_K3_pre6",
-        "time": "2026/12/09",
-        "ispreview": true,
-        "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre6.jar",
-        "forge": "Neo119"
-    },
-    {
-        "name": "26.3-OptiFine_HD_U_K3_pre5",
-        "time": "2026/12/08",
-        "ispreview": true,
-        "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre5.jar",
-        "forge": "Neo118"
-    },
-    {
-        "name": "26.3-OptiFine_HD_U_K3_pre4",
-        "time": "2026/12/08",
-        "ispreview": true,
-        "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre4.jar",
-        "forge": "Neo118"
-    },
-    {
-        "name": "26.3-OptiFine_HD_U_K3_pre3",
-        "time": "2026/12/06",
-        "ispreview": true,
-        "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre3.jar",
-        "forge": "Neo118"
-    },
-    {
-        "name": "26.3-OptiFine_HD_U_K3_pre2",
-        "time": "2026/11/30",
-        "ispreview": true,
-        "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre2.jar",
-        "forge": null
-    },
-    {
-        "name": "26.3-OptiFine_HD_U_K3_pre1",
-        "time": "2026/11/26",
-        "ispreview": true,
-        "mcversion": "26.3",
-        "filename": "preview_OptiFine_26.3_HD_U_K3_pre1.jar",
-        "forge": null
     },
     {
         "name": "26.2-OptiFine_HD_U_K2_pre5",
